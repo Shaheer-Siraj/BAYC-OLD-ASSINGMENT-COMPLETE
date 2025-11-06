@@ -1,0 +1,308 @@
+  @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+  *{
+      margin: 0%;
+    padding: 0%;
+    font-family: "Montserrat", sans-serif;
+ }
+ body{
+  
+    background-color: black;
+    padding: 20px 100px ;
+}
+.logo{
+   width: 180px ;
+   color: white;
+}
+.logo img{
+    width: 100%;
+}
+header{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+header nav{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    text-decoration: none;
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    color: white;
+    align-items: center;
+}
+nav :hover{
+    color: #BFC500;
+}
+ 
+.first h1{
+    padding-bottom: 40px;
+    padding-top: 50px;
+    text-align: center;
+    width: 400px;
+    margin-right: 100px;
+    
+}
+.c-yellow{
+    color: #BFC500;
+    font-family:"Montserrat", sans-serif;
+    font-size: 30px;
+    /* margin-right: 000px; */
+}
+.second{
+    color: white;
+    
+}
+.second h4{
+    margin-bottom: 30px;
+}
+
+h1{
+    color: white;
+    margin-left: 0%;
+    text-align: left;
+    justify-content: center;
+    margin-bottom:10px ;
+}
+.prag{
+    color: white;
+text-align: justify;
+    width: 300px;
+    font-weight: lighter;
+}
+/* #flex{
+    display: flex;
+    align-items: center;
+align-items: flex-end;
+} */
+.banner{
+    width: 100%;
+    height: 80px;
+    background-color: #BFC500;
+    display: flex;
+    justify-content: space-evenly;
+}
+.main{
+    display: flex;
+    margin-top: 60px;
+
+}
+.first{
+margin-right: 50px;
+}
+
+.monkeybox img{
+    margin-right: 10px;
+    margin-top: 10px;
+}
+#prag1 {
+    color: white;
+    width: 60%;
+    margin-bottom: 50px;
+}
+
+#note{
+    color: white;
+    width: 30%;
+    font-size: 12px;
+    font-weight: lighter;
+
+}
+
+.pnote{
+    display: flex;
+    justify-content: space-between;
+}
+.buy{
+    font-size: 25px;
+    padding-top: ;
+    width: 200px;
+    padding-top:2.5% ;
+    font-weight: bold;
+    
+}
+.midp{
+font-size: 16px;
+width: 250px;
+padding-top:1% ;
+}
+.buybutton div{
+    background-color: black;
+    font-size: 14px;
+    color: #BFC500;
+    width: 160px;
+    height: 25px;
+    margin-top: 8%;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+hr{
+    margin-top:60px ;
+    margin-bottom: 60px;
+
+}
+.textgif{
+    display: flex;
+    justify-content: space-between;
+
+}
+.hp{
+    color: white;
+    width: 55%;
+
+}
+.hp h1{
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.hp p{
+    line-height: 25px;
+}
+.hp a{
+    color: #BFC500;
+}
+.gif{
+    width: 65%;
+    margin-left: 20%;
+}
+#club h1{
+    font-weight: bolder;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 30px;
+}
+#club p{
+    color: white;
+}
+#imgorcap{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: 30px;
+
+}
+
+.icons{
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.img2{
+    margin-top: 40px;
+}
+
+.img3{
+    margin-top: 50px;
+}
+
+.img5{
+    margin-top: 15px;
+}
+
+.caption{
+    font-family: "Montserrat",sans-serif ;
+    color: white;
+    font-size: 13px;
+    font-weight: lighter;
+    width: 150px;
+}
+
+.line3{
+    width: 96%;
+    margin: 130px 60px 40px 60px;
+    height: 1px;
+    background-color: aliceblue;
+    align-items: center;
+}
+
+#bathroom{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#bathroom h1{
+    color: white;
+    font-family: "Montserrat",sans-serif ;
+    font-weight: 900;
+    font-size: 30px;
+    width: 500px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+#bathroom p{
+    color: white;
+    font-family:"Montserrat", sans-serif ;
+    width: 75%;
+    word-spacing: 5px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+hr{
+    margin-left: 30px;
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+#roadmap h1{
+    color: white;
+    font-family: "Montserrat",sans-serif ;
+    font-weight: 900;
+    font-size: 30px;
+    width: 500px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+#roadmap p{
+    color: white;
+    font-family:"Montserrat", sans-serif ;
+    width: 99%;
+    word-spacing: 5px;
+    margin-bottom: 30px;
+    margin-left: 30px;
+}
+
+#shirtbox{
+    margin-top: 60px;
+    margin-left: 40px;
+    display: flex;
+    /* align-items: center;
+    justify-content: center; */
+
+}
+
+.shirttext span{
+    font-family: "Montserrat",sans-serif ;
+    color:rgb(191, 197, 0);
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 30px;
+    text-align: justify;
+}
+
+.shirttext {
+    width: 100%;
+    font-family: "Montserrat",sans-serif ;
+    color: white;
+    margin-bottom: 40px;
+    display: flex;
+}
+
+.cut{
+    width: 70%;
+    text-decoration: line-through;
+}
+
+.shirt{
+    background-color:rgb(191, 197, 0);
+    width: 350px;
+    height: 380px;
+}
